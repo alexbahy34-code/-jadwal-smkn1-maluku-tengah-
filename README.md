@@ -1,1 +1,1 @@
-# -jadwal-smkn1-maluku-tengah-
+index.html
